@@ -1,0 +1,20 @@
+{
+  "_comment": "CO2 grams per ton-km, sourced from EPA/IMO 4th GHG study averages",
+  "ocean": {
+    "container": 8.4,
+    "bulk": 3.5,
+    "tanker": 5.0
+  },
+  "air": {
+    "belly": 602.0,
+    "freighter": 538.0
+  },
+  "truck": {
+    "ftl": 62.0,
+    "ltl": 81.0
+  },
+  "rail": {
+    "intermodal": 22.0,
+    "bulk": 15.0
+  }
+}

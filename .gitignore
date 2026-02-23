@@ -1,0 +1,36 @@
+# bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# virtual env
+.venv/
+venv/
+env/
+ENV/
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# build / dist
+build/
+dist/
+*.egg-info/
+*.egg
+
+# local / secrets
+.env
+*.local

@@ -1,0 +1,48 @@
+sanctions:
+  # countries under broad US/EU sanctions
+  full_embargo:
+    - KP
+    - IR
+    - SY
+    - CU
+  partial_restrictions:
+    - RU
+    - BY
+    - VE
+
+trade_agreements:
+  USMCA:
+    members: [US, CA, MX]
+    duty_reduction: 1.0   # full elimination
+  EU:
+    members: [DE, NL, BE, FR, IT, ES, PL, SE, AT, IE, PT, FI, DK, CZ, RO, HU, BG, HR, SK, SI, LT, LV, EE, CY, LU, MT]
+    duty_reduction: 1.0
+  RCEP:
+    members: [CN, JP, KR, AU, NZ, SG, TH, VN, MY, ID, PH, MM, KH, LA, BN]
+    duty_reduction: 0.9
+  CPTPP:
+    members: [JP, CA, AU, MX, SG, VN, MY, CL, NZ, PE, BN]
+    duty_reduction: 0.95
+  MERCOSUR:
+    members: [BR, AR, UY, PY]
+    duty_reduction: 1.0
+  ASEAN:
+    members: [SG, TH, VN, MY, ID, PH, MM, KH, LA, BN]
+    duty_reduction: 0.85
+  GCC:
+    members: [AE, SA, QA, KW, BH, OM]
+    duty_reduction: 1.0
+
+emission_control_areas:
+  - name: North Sea
+    applies_to: [NLRTM, DEHAM, BEANR, GBFXT]
+    fuel_surcharge_pct: 0.12
+  - name: Baltic Sea
+    applies_to: []
+    fuel_surcharge_pct: 0.12
+  - name: North America
+    applies_to: [USNYC, USLAX, USLGB, USSAV, USHOU]
+    fuel_surcharge_pct: 0.10
+  - name: US Caribbean
+    applies_to: []
+    fuel_surcharge_pct: 0.10

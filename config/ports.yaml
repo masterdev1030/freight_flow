@@ -1,0 +1,26 @@
+# major hub connections — which ports connect to which via direct services
+hub_connections:
+  CNSHA:
+    ocean: [KRPUS, JPYOK, SGSIN, NLRTM, DEHAM, USLAX, USNYC, AEJEA, TWKHH]
+    rail: []
+    truck: [CNNBO, CNSZX]
+  SGSIN:
+    ocean: [CNSHA, THLCH, MYPKG, INNSA, AEJEA, NLRTM, AUBNE, JPYOK]
+    rail: []
+    truck: [MYPKG]
+  NLRTM:
+    ocean: [CNSHA, SGSIN, USNYC, BEANR, GBFXT, BRSSZ, AEJEA, DEHAM]
+    rail: [DEHAM, ITMIL]
+    truck: [BEANR, DEHAM]
+  USLAX:
+    ocean: [CNSHA, CNNBO, KRPUS, JPYOK, AUBNE, TWKHH]
+    rail: [USHOU, USNYC]
+    truck: [USLGB]
+  USNYC:
+    ocean: [NLRTM, DEHAM, BEANR, GBFXT, BRSSZ, USSAV]
+    rail: [USLAX, USHOU, USSAV]
+    truck: [USSAV]
+  AEJEA:
+    ocean: [CNSHA, SGSIN, INNSA, INMUN, NLRTM, ZADUR, EGPSD]
+    rail: []
+    truck: []

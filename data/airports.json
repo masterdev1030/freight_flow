@@ -1,0 +1,19 @@
+{
+  "PVG": {"name": "Shanghai Pudong", "country": "CN", "lat": 31.1443, "lon": 121.8083, "timezone": "Asia/Shanghai"},
+  "HKG": {"name": "Hong Kong Intl", "country": "HK", "lat": 22.308, "lon": 113.9185, "timezone": "Asia/Hong_Kong"},
+  "SIN": {"name": "Changi", "country": "SG", "lat": 1.3644, "lon": 103.9915, "timezone": "Asia/Singapore"},
+  "ICN": {"name": "Incheon", "country": "KR", "lat": 37.4602, "lon": 126.4407, "timezone": "Asia/Seoul"},
+  "NRT": {"name": "Narita", "country": "JP", "lat": 35.7647, "lon": 140.3864, "timezone": "Asia/Tokyo"},
+  "AMS": {"name": "Schiphol", "country": "NL", "lat": 52.3086, "lon": 4.7639, "timezone": "Europe/Amsterdam"},
+  "FRA": {"name": "Frankfurt", "country": "DE", "lat": 50.0379, "lon": 8.5622, "timezone": "Europe/Berlin"},
+  "LHR": {"name": "Heathrow", "country": "GB", "lat": 51.47, "lon": -0.4543, "timezone": "Europe/London"},
+  "CDG": {"name": "Charles de Gaulle", "country": "FR", "lat": 49.0097, "lon": 2.5479, "timezone": "Europe/Paris"},
+  "DXB": {"name": "Dubai Intl", "country": "AE", "lat": 25.2532, "lon": 55.3657, "timezone": "Asia/Dubai"},
+  "JFK": {"name": "John F. Kennedy", "country": "US", "lat": 40.6413, "lon": -73.7781, "timezone": "America/New_York"},
+  "LAX": {"name": "Los Angeles Intl", "country": "US", "lat": 33.9416, "lon": -118.4085, "timezone": "America/Los_Angeles"},
+  "ORD": {"name": "O'Hare", "country": "US", "lat": 41.9742, "lon": -87.9073, "timezone": "America/Chicago"},
+  "MIA": {"name": "Miami Intl", "country": "US", "lat": 25.7959, "lon": -80.287, "timezone": "America/New_York"},
+  "BOM": {"name": "Mumbai", "country": "IN", "lat": 19.0896, "lon": 72.8656, "timezone": "Asia/Kolkata"},
+  "GRU": {"name": "Guarulhos", "country": "BR", "lat": -23.4356, "lon": -46.4731, "timezone": "America/Sao_Paulo"},
+  "SYD": {"name": "Sydney", "country": "AU", "lat": -33.9461, "lon": 151.1772, "timezone": "Australia/Sydney"}
+}

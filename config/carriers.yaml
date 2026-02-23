@@ -1,0 +1,79 @@
+ocean:
+  - id: maersk
+    name: Maersk
+    scac: MAEU
+    reliability: 0.88
+  - id: msc
+    name: MSC
+    scac: MSCU
+    reliability: 0.85
+  - id: cosco
+    name: COSCO Shipping
+    scac: COSU
+    reliability: 0.82
+  - id: cma_cgm
+    name: CMA CGM
+    scac: CMDU
+    reliability: 0.86
+  - id: hapag
+    name: Hapag-Lloyd
+    scac: HLCU
+    reliability: 0.87
+  - id: one_line
+    name: Ocean Network Express
+    scac: ONEY
+    reliability: 0.84
+  - id: evergreen
+    name: Evergreen Marine
+    scac: EGLV
+    reliability: 0.83
+
+air:
+  - id: fedex_cargo
+    name: FedEx Cargo
+    scac: FEDX
+    reliability: 0.93
+  - id: ups_cargo
+    name: UPS Airlines
+    scac: UPSA
+    reliability: 0.92
+  - id: cathay_cargo
+    name: Cathay Cargo
+    scac: CATH
+    reliability: 0.90
+  - id: emirates_skycargo
+    name: Emirates SkyCargo
+    scac: EKSC
+    reliability: 0.91
+  - id: lufthansa_cargo
+    name: Lufthansa Cargo
+    scac: LHCA
+    reliability: 0.89
+
+truck:
+  - id: jb_hunt
+    name: J.B. Hunt
+    scac: JBHT
+    reliability: 0.87
+  - id: schneider
+    name: Schneider National
+    scac: SNLU
+    reliability: 0.86
+  - id: xpo_logistics
+    name: XPO Logistics
+    scac: XPOL
+    reliability: 0.84
+
+rail:
+  - id: bnsf
+    name: BNSF Railway
+    scac: BNSF
+    reliability: 0.82
+  - id: union_pacific
+    name: Union Pacific
+    scac: UPRR
+    reliability: 0.81
+  - id: csx
+    name: CSX Transportation
+    scac: CSXT
+    reliability: 0.80
